@@ -116,4 +116,11 @@ flask run
 This project is licensed under the MIT License.  
 See the [LICENSE](LICENSE) file for more details.
 
+## 👥 Team Members
+
+1. Aneesh Adithya SR
+2. Amogh Madhu Kashyap
+3. Rajath D Kudur
+4. Vaibhav M Chittakki
+
 
